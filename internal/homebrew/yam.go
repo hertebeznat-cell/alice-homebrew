@@ -29,7 +29,7 @@ import (
 // or .yap archives itself.
 const (
 	YamV2Registry = "https://repo.yse.wtf/v2"
-	YamV2Key      = "ed25519:5Rz8F47uftWVU5kLgWYhprkEZ4rpP2kecUge/a7KQas="
+	YamV2Key      = "ed25519:N0avcMrZi6t7na/jxeBjqmcOwYHKjalq80iNxdXLuxQ="
 	YamV1Index    = "https://raw.githubusercontent.com/nyakokitsu/yapkg/registry/index.json"
 	YamV1Daemon   = "http://127.0.0.1:8099"
 	yamReleases   = "https://api.github.com/repos/nyakokitsu/yam/releases?per_page=30"
